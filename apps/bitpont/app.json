@@ -1,0 +1,16 @@
+{
+  "appCategory": "DeFi",
+  "appName": "Bitpont",
+  "appSummary": "Compare swap quotes and bridge USDC across EVM networks.",
+  "appWebsiteUrl": "https://www.bitpont.com/bridge/ethereum/usdc/base/usdc/",
+  "externalUrls": {
+    "twitter": "https://x.com/bitpont",
+    "github": "https://github.com/bitpont"
+  },
+  "appWebsiteUrlsByChainId": {
+    "eip155:1": "https://www.bitpont.com/swap/ethereum/eth/usdc/",
+    "eip155:10": "https://www.bitpont.com/swap/optimism/eth/usdc/",
+    "eip155:8453": "https://www.bitpont.com/swap/base/eth/usdc/",
+    "eip155:42161": "https://www.bitpont.com/swap/arbitrum/eth/usdc/"
+  }
+}
